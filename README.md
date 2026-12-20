@@ -1,7 +1,7 @@
 # WhoHasIt
-> Have you ever lent something and forgotten who has it? Maybe you just completely forgot about it and years later you're searching your garage for a drill that you swear you used to have, but has mysteriously vanished.
+**This is a development version and not intended for general use. If you use it and it breaks please let me know how so I can make sure I include it in my todo list**
 
-This is a development version and not intended for general use. If you use it and it breaks please let me know how so I can make sure I include it in my todo list.
+Have you ever lent something and forgotten who has it? Maybe you just completely forgot about it and years later you're searching your garage for a drill that you swear you used to have, but has mysteriously vanished.
 
 > as a person who lends a lot of items, I want to be able to record the items I've lent and who I have lent them to. This will help me track my items and who I need to speak to when I want them back.
 
