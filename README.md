@@ -49,7 +49,7 @@ This is a development version and not intended for general use. If you use it an
 * I enter the drill into the item field and Jill into the borrower field - the app updates to show the new entry
 * I hand my drill over to Jill
 
-**Two days later**
+*Two days later*
 
 * Dan asks to borrow my drill
 * Being the forgetful person I am, I open whohasit and try to enter the item and borrower name
@@ -57,7 +57,7 @@ This is a development version and not intended for general use. If you use it an
 * The entry is rejected - the item already has an active loan
 * I open the active loan list and see the drill is loaned to Jill - silly me!
 
-**Five days later**
+*Five days later*
 
 * Jill returns the drill to me
 * I open the app and enter the screwdriver as returned
@@ -65,7 +65,7 @@ This is a development version and not intended for general use. If you use it an
 * I enter the drill as returned
 * The drill is removed from the active loan list - thanks Jill!
 
-**I call Dan**
+*I call Dan*
 
 * The drill is available now, Dan still needs it
 * I enter the "&nbsp;&nbsp;&nbsp;&nbsp;Drill&nbsp;&nbsp;&nbsp;&nbsp;" into the item field and "&nbsp;&nbsp;&nbsp;Dan&nbsp;&nbsp;" into the borrower field - the cat jumped on my keyboard!
