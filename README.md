@@ -68,5 +68,5 @@ This is a development version and not intended for general use. If you use it an
 **I call Dan**
 
 * The drill is available now, Dan still needs it
-* I enter the "              Drill              " into the item field and "   Dan  " into the borrower field - the cat jumped on my keyboard!
+* I enter the "&nbsp;&nbsp;&nbsp;&nbsp;Drill&nbsp;&nbsp;&nbsp;&nbsp;" into the item field and "&nbsp;&nbsp;&nbsp;Dan&nbsp;&nbsp;`" into the borrower field - the cat jumped on my keyboard!
 * The app correctly displays the text as "Drill" and "Dan" and records the item name and borrower name correctly in storage
