@@ -43,8 +43,8 @@ This is a development version and not intended for general use. If you use it an
 
 ## A Successful App
 * Jill wants to borrow a drill from me
-* I open whohasit in my terminal and list my current active loans
-* The drill is not listed, so I expect to be able to find my drill in my garage
+* I open *whohasit* in my terminal and list my current active loans
+* The drill is not listed, so I expect to be able to find it in my garage
 * My drill is right where it should be
 * I enter the drill into the item field and Jill into the borrower field - the app updates to show the new entry
 * I hand my drill over to Jill
@@ -52,8 +52,8 @@ This is a development version and not intended for general use. If you use it an
 *Two days later*
 
 * Dan asks to borrow my drill
-* Being the forgetful person I am, I open whohasit and try to enter the item and borrower name
-* I enter Drill into the item field and Dan into the borrower field
+* Being a forgetful person, I open *whohasit* and enter the item and borrower name
+* I enter Drill into the item field and Dan into the borrower field and click save
 * The entry is rejected - the item already has an active loan
 * I open the active loan list and see the drill is loaned to Jill - silly me!
 
@@ -69,4 +69,4 @@ This is a development version and not intended for general use. If you use it an
 
 * The drill is available now, Dan still needs it
 * I enter the "&nbsp;&nbsp;&nbsp;&nbsp;Drill&nbsp;&nbsp;&nbsp;&nbsp;" into the item field and "&nbsp;&nbsp;&nbsp;Dan&nbsp;&nbsp;" into the borrower field - the cat jumped on my keyboard!
-* The app correctly displays the text as "Drill" and "Dan" and records the item name and borrower name correctly in storage
+* *whohasit* correctly displays the text as "Drill" and "Dan" and records the item name and borrower name correctly in storage
